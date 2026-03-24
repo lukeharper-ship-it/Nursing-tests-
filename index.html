@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCLEX-Style Nursing Exam: Modules 5 & 6</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>NCLEX-Style Nursing Exam</h1>
+            <h2>Cardiac and Respiratory Alterations</h2>
+            <p class="subtitle">Modules 5 & 6 - 3rd Year Nursing Students</p>
+        </header>
+
+        <div id="exam-info" class="exam-info">
+            <p><strong>Instructions:</strong> Select the best answer for each question. Each question requires application of nursing knowledge and critical thinking.</p>
+            <p><strong>Total Questions:</strong> 30 | <strong>Time Limit:</strong> None</p>
+            <button id="start-exam" class="btn btn-primary">Start Exam</button>
+        </div>
+
+        <div id="exam-container" class="exam-container hidden">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <div class="question-counter">
+                <span id="current-question">1</span> / <span id="total-questions">30</span>
+            </div>
+
+            <div id="question-container" class="question-container">
+                <!-- Questions will be dynamically loaded here -->
+            </div>
+
+            <div class="navigation-buttons">
+                <button id="prev-btn" class="btn btn-secondary" disabled>Previous</button>
+                <button id="next-btn" class="btn btn-primary">Next</button>
+                <button id="submit-btn" class="btn btn-success hidden">Submit Exam</button>
+            </div>
+
+            <div class="question-navigator">
+                <h3>Question Navigator</h3>
+                <div id="question-grid" class="question-grid">
+                    <!-- Question numbers will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <div id="results-container" class="results-container hidden">
+            <h2>Exam Results</h2>
+            <div class="score-summary">
+                <div class="score-circle">
+                    <span id="score-percentage">0%</span>
+                </div>
+                <p class="score-text">
+                    You answered <span id="correct-count">0</span> out of <span id="total-count">30</span> questions correctly.
+                </p>
+            </div>
+
+            <div class="module-breakdown">
+                <h3>Module Breakdown</h3>
+                <div class="module-scores">
+                    <div class="module-score">
+                        <h4>Module 5: Cardiac</h4>
+                        <p><span id="cardiac-score">0</span> / 22 correct (<span id="cardiac-percentage">0%</span>)</p>
+                    </div>
+                    <div class="module-score">
+                        <h4>Module 6: Respiratory</h4>
+                        <p><span id="respiratory-score">0</span> / 8 correct (<span id="respiratory-percentage">0%</span>)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="detailed-results" class="detailed-results">
+                <h3>Detailed Results</h3>
+                <!-- Detailed results will be shown here -->
+            </div>
+
+            <div class="action-buttons">
+                <button id="review-btn" class="btn btn-primary">Review Answers</button>
+                <button id="retake-btn" class="btn btn-secondary">Retake Exam</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
